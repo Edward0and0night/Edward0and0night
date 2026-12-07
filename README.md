@@ -28,12 +28,6 @@ Paste a novel chapter, get a shot-by-shot storyboard.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-6E4AFF?style=flat-square) ![AI Agents](https://img.shields.io/badge/AI%20Agents-10A37F?style=flat-square)
 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Edward0and0night&show_icons=true&hide_border=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Edward0and0night&layout=compact&hide_border=true&theme=default)
-
 ## Connect
 
 - **GitHub:** [@Edward0and0night](https://github.com/Edward0and0night)
